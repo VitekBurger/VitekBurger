@@ -1,6 +1,17 @@
 <div align="center">
 
-![avatar](https://avatars.githubusercontent.com/u/291394073?s=96&v=4)
+![avatar](https://avatars.githubusercontent.com/u/291394073?s=128&v=4)
   
-# Витек бургер
-Telegram - https://t.me/VitekBurger
+# ( -_•)▄︻テحكـ━一
+
+**Telegram - [@codexexist](https://t.me/codexexist)**
+
+**Discord - kiro_cli.com**
+
+**YouGame - [kiro cli](https://yougame.biz/members/2000438/)**
+
+
+## my project
+
+**[@cursor_abuse](https://t.me/cursor_abuse)**
+
