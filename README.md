@@ -4,7 +4,7 @@
   
 # ( -_•)▄︻テحكـ━一
 
-**Telegram - [@codexexist](https://t.me/codexexist)**
+**Telegram - [@androidbackdoor](https://t.me/androidbackdoor)**
 
 **Discord - kiro_cli.com**
 
