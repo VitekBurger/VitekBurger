@@ -9,7 +9,7 @@
 # ( -_•)▄︻テحكـ━一
 **Contact with me:**
 
-**Telegram - [@androidbackdoor](https://t.me/androidbackdoor)**
+**Telegram - [@LNRvpn](https://t.me/lnrvpn)**
 
 ## my project
 **[VitekBurger/BurgerTools](https://github.com/VitekBurger/BurgerTools)**
