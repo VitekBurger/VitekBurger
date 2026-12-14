@@ -9,10 +9,8 @@
 # ( -_•)▄︻テحكـ━一
 **Contact with me:**
 
-**Telegram - [@LNRvpn](https://t.me/lnrvpn)**
+**Братва мне всё, я братве всё**
 
 ## my project
 **[VitekBurger/BurgerTools](https://github.com/VitekBurger/BurgerTools)**
-
-**[@cursor_abuse](https://t.me/cursor_abuse)** -- in beta test
 
